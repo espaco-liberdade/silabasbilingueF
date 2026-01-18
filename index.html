@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sílaba F Completa - Casa Bilíngue Kids</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; background-color: #f0f7ff; color: #333; scroll-behavior: smooth; }
+        .kids-font { font-family: 'Fredoka', sans-serif; }
+        .card-word { background: white; border-radius: 24px; border: 4px solid #e0e7ff; transition: all 0.3s ease; height: 100%; display: flex; flex-direction: column; }
+        .card-word:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); }
+        .syllable-btn { background: #f3f0ff; border: 2px solid #ddd6fe; color: #6d28d9; padding: 6px 12px; border-radius: 12px; font-weight: 700; font-size: 1.2rem; transition: all 0.2s; cursor: pointer; }
+        .syllable-btn:hover { background: #9b59b6; color: white; transform: scale(1.1); }
+        .btn-audio { background: #2ecc71; color: white; padding: 5px 12px; border-radius: 50px; font-size: 0.85rem; display: inline-flex; align-items: center; gap: 5px; cursor: pointer; border: none; }
+        .transcription { color: #e67e22; font-style: italic; font-size: 0.85rem; font-weight: 500; }
+        .translation-text { color: #555; font-size: 0.8rem; font-weight: 500; display: block; margin-top: -2px; }
+        .nav-dot { width: 45px; height: 45px; display: flex; align-items: center; justify-content: center; border-radius: 50%; color: white; font-weight: bold; text-decoration: none; transition: transform 0.2s; }
+        .nav-dot:hover { transform: scale(1.2); }
+        .header-sticky { position: sticky; top: 0; z-index: 50; background: rgba(240, 247, 255, 0.95); backdrop-filter: blur(8px); padding-bottom: 10px; border-bottom: 2px solid #e0e7ff; }
+        .btn-nav-top { transition: all 0.3s; box-shadow: 0 4px 0 rgba(0,0,0,0.1); font-weight: bold; }
+        .btn-nav-top:hover { transform: translateY(-2px); box-shadow: 0 6px 0 rgba(0,0,0,0.1); }
+        .btn-nav-top:active { transform: translateY(2px); box-shadow: 0 0 0 rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <div class="max-w-6xl mx-auto">
+        <!-- Navegação de Topo Principal -->
+        <div class="flex flex-col sm:flex-row justify-center gap-4 mb-10">
+            <a href="https://espaco-liberdade.github.io/CasaBilingueKids/" class="btn-nav-top bg-purple-600 text-white py-3 px-6 rounded-2xl text-center">
+                🏠 Voltar ao Menu Principal
+            </a>
+            <a href="https://espaco-liberdade.github.io/silabasbilingue" class="btn-nav-top bg-orange-500 text-white py-3 px-6 rounded-2xl text-center">
+                🔤 Menu das Sílabas
+            </a>
+        </div>
+
+        <!-- Header -->
+        <header class="text-center mb-6">
+            <h1 class="kids-font text-4xl text-purple-600">CASA BILÍNGUE KIDS</h1>
+            <p class="text-orange-500 font-semibold italic text-sm">O jeito mais natural de Criar um pequeno bilíngue</p>
+            <div class="inline-block bg-yellow-400 px-6 py-1 rounded-full mt-2 shadow-md">
+                <span class="kids-font text-lg text-white">Módulo Sílaba Bilíngue - Letra F</span>
+            </div>
+            <p class="text-gray-400 text-xs mt-1">Autor: Fábio de Almeida</p>
+        </header>
+
+        <!-- Menu de Navegação Rápida -->
+        <div class="header-sticky mb-10">
+            <nav class="flex justify-center gap-3 py-4 flex-wrap">
+                <a href="#sec-fa" class="nav-dot bg-red-400">FA</a>
+                <a href="#sec-fe" class="nav-dot bg-blue-400">FE</a>
+                <a href="#sec-fi" class="nav-dot bg-green-400">FI</a>
+                <a href="#sec-fo" class="nav-dot bg-orange-400">FO</a>
+                <a href="#sec-fu" class="nav-dot bg-purple-400">FU</a>
+                <a href="#sec-fao" class="nav-dot bg-yellow-600">FÃO</a>
+            </nav>
+            <div class="text-center text-[10px] text-gray-500 uppercase tracking-widest">Toque nas sílabas para ouvir o som</div>
+        </div>
+
+        <!-- SEÇÕES -->
+        <div id="content-area">
+            <section id="sec-fa" class="mb-20">
+                <h2 class="kids-font text-3xl text-red-500 border-b-4 border-red-200 mb-8 pb-2">Lição 19: Família do FA</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="grid-fa"></div>
+            </section>
+
+            <section id="sec-fe" class="mb-20">
+                <h2 class="kids-font text-3xl text-blue-500 border-b-4 border-blue-200 mb-8 pb-2">Lição 20: Família do FE</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="grid-fe"></div>
+            </section>
+
+            <section id="sec-fi" class="mb-20">
+                <h2 class="kids-font text-3xl text-green-500 border-b-4 border-green-200 mb-8 pb-2">Lição 21: Família do FI</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="grid-fi"></div>
+            </section>
+
+            <section id="sec-fo" class="mb-20">
+                <h2 class="kids-font text-3xl text-orange-500 border-b-4 border-orange-200 mb-8 pb-2">Lição 22: Família do FO</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="grid-fo"></div>
+            </section>
+
+            <section id="sec-fu" class="mb-20">
+                <h2 class="kids-font text-3xl text-purple-500 border-b-4 border-purple-200 mb-8 pb-2">Lição 23: Família do FU</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="grid-fu"></div>
+            </section>
+
+            <section id="sec-fao" class="mb-20">
+                <h2 class="kids-font text-3xl text-yellow-700 border-b-4 border-yellow-200 mb-8 pb-2">Lição 24: O Som do FÃO</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="grid-fao"></div>
+            </section>
+        </div>
+    </div>
+
+    <script>
+        const data = {
+            fa: [
+                { pt: "FA-CA", en: "Knife", tr: "(NÁIF)", emoji: "🔪", s1: "Be careful with the knife.", t1: "Tenha cuidado com a faca.", st1: "(/bi ké-r-ful uíd dâ náif/)", s2: "The knife is sharp.", t2: "A faca está afiada.", st2: "(/dâ náif iz shárp/)" },
+                { pt: "FA-DA", en: "Fairy", tr: "(FÉ-RI)", emoji: "🧚‍♀️", s1: "The tooth fairy is coming.", t1: "A fada do dente está chegando.", st1: "(/dâ tuth fé-ri iz kâ-mín/)", s2: "I like fairy tales.", t2: "Eu gosto de contos de fadas.", st2: "(/ai láik fé-ri têils/)" },
+                { pt: "FA-MÍ-LI-A", en: "Family", tr: "(FÉ-MI-LI)", emoji: "👨‍👩‍👧‍👦", s1: "I love my family.", t1: "Eu amo minha família.", st1: "(/ai lâv mai fé-mi-li/)", s2: "We are a happy family.", t2: "Nós somos uma família feliz.", st2: "(/ui ar ê hép-pi fé-mi-li/)" },
+                { pt: "FAN-TAS-MA", en: "Ghost", tr: "(GÔUST)", emoji: "👻", s1: "I am not afraid of ghosts.", t1: "Eu não tenho medo de fantasmas.", st1: "(/ai ém nót ê-frêid ôv gôusts/)", s2: "A friendly ghost.", t2: "Um fantasma amigável.", st2: "(/ê frénd-li gôust/)" },
+                { pt: "FA-ROL", en: "Traffic light", tr: "(TRÉ-FIK LÁIT)", emoji: "🚦", s1: "Stop at the red light.", t1: "Pare no sinal vermelho.", st1: "(/stóp ét dâ réd láit/)", s2: "The lighthouse is far.", t2: "O farol está longe.", st2: "(/dâ láit-háuss iz fár/)" },
+                { pt: "FA-ZEN-DA", en: "Farm", tr: "(FÁRM)", emoji: "🚜", s1: "I visit the farm.", t1: "Eu visito a fazenda.", st1: "(/ai ví-zit dâ fárm/)", s2: "Cows live on the farm.", t2: "As vacas moram na fazenda.", st2: "(/káuz lív on dâ fárm/)" },
+                { pt: "FÁ-BRI-CA", en: "Factory", tr: "(FÉK-TÔ-RI)", emoji: "🏭", s1: "A chocolate factory.", t1: "Uma fábrica de chocolate.", st1: "(/ê tchó-kô-lit fék-tô-ri/)", s2: "Big factory.", t2: "Fábrica grande.", st2: "(/bíg fék-tô-ri/)" },
+                { pt: "FA-RI-NHA", en: "Flour", tr: "(FLÁU-ÊR)", emoji: "🌾", s1: "Wheat flour.", t1: "Farinha de trigo.", st1: "(/uít fláu-êr/)", s2: "I need flour for the cake.", t2: "Eu preciso de farinha para o bolo.", st2: "(/ai níd fláu-êr fôr dâ kêik/)" },
+                { pt: "FAI-XA", en: "Sash", tr: "(SÉSH)", emoji: "🥋", s1: "A yellow sash.", t1: "Uma faixa amarela.", st1: "(/ê ié-lou sésh/)", s2: "Wear the sash.", t2: "Use a faixa.", st2: "(/uêr dâ sésh/)" },
+                { pt: "FAL-CÃO", en: "Falcon", tr: "(FÉL-KÔN)", emoji: "🦅", s1: "The falcon flies high.", t1: "O falcão voa alto.", st1: "(/dâ fél-kôn fláiz hái/)", s2: "Sharp falcon eyes.", t2: "Olhos de falcão afiados.", st2: "(/shárp fél-kôn áis/)" },
+                { pt: "FA-CE", en: "Face", tr: "(FÊISS)", emoji: "🙂", s1: "Wash your face.", t1: "Lave seu rosto.", st1: "(/uósh iór fêiss/)", s2: "Smiling face.", t2: "Rosto sorridente.", st2: "(/smái-lín fêiss/)" },
+                { pt: "FA-LAR", en: "Speak", tr: "(SPÍK)", emoji: "🗣️", s1: "I can speak English.", t1: "Eu consigo falar inglês.", st1: "(/ai kén spík ín-glísh/)", s2: "Speak to me.", t2: "Fale comigo.", st2: "(/spík tu mi/)" }
+            ],
+            fe: [
+                { pt: "FEI-JÃO", en: "Bean", tr: "(BÍN)", emoji: "🫘", s1: "I like rice and beans.", t1: "Eu gosto de arroz e feijão.", st1: "(/ai láik ráiss énd bínz/)", s2: "Black beans.", t2: "Feijões pretos.", st2: "(/blék bínz/)" },
+                { pt: "FE-LIZ", en: "Happy", tr: "(HÉP-PI)", emoji: "😄", s1: "I am happy.", t1: "Eu sou feliz.", st1: "(/ai ém hép-pi/)", s2: "Happy birthday!", t2: "Feliz aniversário!", st2: "(/hép-pi bûrd-dêi/)" },
+                { pt: "FER-RA-MEN-TA", en: "Tool", tr: "(TÚL)", emoji: "🛠️", s1: "The tool is useful.", t1: "A ferramenta é útil.", st1: "(/dâ túl iz iú-s-ful/)", s2: "Dad's tools.", t2: "As ferramentas do papai.", st2: "(/dédz túlz/)" },
+                { pt: "FES-TA", en: "Party", tr: "(PÁR-TI)", emoji: "🥳", s1: "Let's go to the party.", t1: "Vamos à festa.", st1: "(/léts gou tu dâ pár-ti/)", s2: "A fun party.", t2: "Uma festa divertida.", st2: "(/ê fân pár-ti/)" },
+                { pt: "FE-I-O", en: "Ugly", tr: "(Â-GLI)", emoji: "🤢", s1: "The monster is ugly.", t1: "O monstro é feio.", st1: "(/dâ món-stêr iz â-gli/)", s2: "Not ugly.", t2: "Não é feio.", st2: "(/nót â-gli/)" },
+                { pt: "FE-RA", en: "Beast", tr: "(BÍST)", emoji: "🦁", s1: "A wild beast.", t1: "Uma fera selvagem.", st1: "(/ê uáild bíst/)", s2: "Strong beast.", t2: "Fera forte.", st2: "(/stróng bíst/)" },
+                { pt: "FE-RI-DA", en: "Wound", tr: "(UÚND)", emoji: "🩹", s1: "Clean the wound.", t1: "Limpe a ferida.", st1: "(/klín dâ uúnd/)", s2: "A small wound.", t2: "Uma ferida pequena.", st2: "(/ê smól uúnd/)" },
+                { pt: "FE-VE-REI-RO", en: "February", tr: "(FÉ-BRU-É-RI)", emoji: "🗓️", s1: "It is February.", t1: "É fevereiro.", st1: "(/it iz fé-bru-é-ri/)", s2: "February is cold.", t2: "Fevereiro é frio.", st2: "(/fé-bru-é-ri iz kôuld/)" },
+                { pt: "FE-CHA-DU-RA", en: "Lock", tr: "(LÓK)", emoji: "🔒", s1: "Put the key in the lock.", t1: "Coloque a chave na fechadura.", st1: "(/pút dâ kí in dâ lók/)", s2: "A golden lock.", t2: "Uma fechadura dourada.", st2: "(/ê gôul-dên lók/)" },
+                { pt: "FEI-RA", en: "Market", tr: "(MÁR-KÊT)", emoji: "🥦", s1: "Go to the market.", t1: "Vá à feira.", st1: "(/gou tu dâ már-kêt/)", s2: "Fresh food at the market.", t2: "Comida fresca na feira.", st2: "(/frésh fúd ét dâ már-kêt/)" },
+                { pt: "FE-NO", en: "Hay", tr: "(HÊI)", emoji: "🌾", s1: "The horse eats hay.", t1: "O cavalo come feno.", st1: "(/dâ hórss íts hêi/)", s2: "Dry hay.", t2: "Feno seco.", st2: "(/drái hêi/)" },
+                { pt: "FEI-TI-CEI-RA", en: "Witch", tr: "(UÍTCH)", emoji: "🧙‍♀️", s1: "The witch has a cat.", t1: "A feiticeira tem um gato.", st1: "(/dâ uítch héz ê két/)", s2: "Good witch.", t2: "Feiticeira boa.", st2: "(/gúd uítch/)" }
+            ],
+            fi: [
+                { pt: "FI-GO", en: "Fig", tr: "(FÍG)", emoji: "🍐", s1: "The fig is purple.", t1: "O figo é roxo.", st1: "(/dâ fíg iz pûr-pôl/)", s2: "I like figs.", t2: "Eu gosto de figos.", st2: "(/ai láik fígz/)" },
+                { pt: "FI-TA", en: "Ribbon", tr: "(RÍ-BÔN)", emoji: "🎀", s1: "A red ribbon.", t1: "Uma fita vermelha.", st1: "(/ê réd rí-bôn/)", s2: "Tie the ribbon.", t2: "Amarre a fita.", st2: "(/tái dâ rí-bôn/)" },
+                { pt: "FI-LA", en: "Queue", tr: "(KIÚ)", emoji: "🚶‍♀️", s1: "Wait in the queue.", t1: "Espere na fila.", st1: "(/uêit in dâ kiú/)", s2: "A long queue.", t2: "Uma fila longa.", st2: "(/ê lóng kiú/)" },
+                { pt: "FI-LHO", en: "Son", tr: "(SÂN)", emoji: "👦", s1: "My son is playing.", t1: "Meu filho está brincando.", st1: "(/mai sân iz plêi-ín/)", s2: "Good son.", t2: "Bom filho.", st2: "(/gúd sân/)" },
+                { pt: "FI-LHA", en: "Daughter", tr: "(DÓ-TÊR)", emoji: "👧", s1: "My daughter is happy.", t1: "Minha filha é feliz.", st1: "(/mai dó-têr iz hép-pi/)", s2: "A beautiful daughter.", t2: "Uma filha linda.", st2: "(/ê biú-ti-ful dó-têr/)" },
+                { pt: "FIL-ME", en: "Movie", tr: "(MÚ-VI)", emoji: "🎬", s1: "Watch a movie.", t1: "Assista a um filme.", st1: "(/uótch ê mú-vi/)", s2: "I like this movie.", t2: "Eu gosto deste filme.", st2: "(/ai láik dhis mú-vi/)" },
+                { pt: "FIM", en: "End", tr: "(ÉND)", emoji: "🔚", s1: "The end.", t1: "O fim.", st1: "(/dâ énd/)", s2: "End of the road.", t2: "Fim da estrada.", st2: "(/énd ôv dâ rôud/)" },
+                { pt: "FI-VE-LA", en: "Buckle", tr: "(BÂ-KÔL)", emoji: "👖", s1: "Buckle your belt.", t1: "Aperte a fivela do cinto.", st1: "(/bâ-kôl iór bélt/)", s2: "Shiny buckle.", t2: "Fivela brilhante.", st2: "(/shái-ni bâ-kôl/)" },
+                { pt: "FI-O", en: "Wire", tr: "(UÁI-ÊR)", emoji: "🧵", s1: "A long wire.", t1: "Um fio longo.", st1: "(/ê lóng uái-êr/)", s2: "Thin wire.", t2: "Fio fino.", st2: "(/thín uái-êr/)" },
+                { pt: "FÍ-GA-DO", en: "Liver", tr: "(LÍ-VÊR)", emoji: "🥩", s1: "Liver is good.", t1: "Fígado é bom.", st1: "(/lí-vêr iz gúd/)", s2: "Eat liver.", t2: "Coma fígado.", st2: "(/it lí-vêr/)" },
+                { pt: "FI-GU-RA", en: "Figure", tr: "(FÍ-GUI-ÊR)", emoji: "🖼️", s1: "Draw a figure.", t1: "Desenhe uma figura.", st1: "(/dró ê fí-gui-êr/)", s2: "Geometric figure.", t2: "Figura geométrica.", st2: "(/dji-ô-mé-trik fí-gui-êr/)" },
+                { pt: "FI-CHA", en: "Token", tr: "(TÔU-KÊN)", emoji: "🪙", s1: "Use the token.", t1: "Use a ficha.", st1: "(/iuz dâ tôu-kên/)", s2: "Metal token.", t2: "Ficha de metal.", st2: "(/mé-tâl tôu-kên/)" }
+            ],
+            fo: [
+                { pt: "FO-GO", en: "Fire", tr: "(FÁI-ÊR)", emoji: "🔥", s1: "The fire is hot.", t1: "O fogo está quente.", st1: "(/dâ fái-êr iz hót/)", s2: "Don't touch fire.", t2: "Não toque no fogo.", st2: "(/dount tâtch fái-êr/)" },
+                { pt: "FO-CA", en: "Seal", tr: "(SÍL)", emoji: "🦭", s1: "The seal is swimming.", t1: "A foca está nadando.", st1: "(/dâ síl iz suí-mín/)", s2: "A cute seal.", t2: "Uma foca fofa.", st2: "(/ê kiút síl/)" },
+                { pt: "FO-TO", en: "Photo", tr: "(FÔU-TÔU)", emoji: "📸", s1: "Take a photo.", t1: "Tire uma foto.", st1: "(/têik ê fôu-tôu/)", s2: "Smile for the photo.", t2: "Sorria para a foto.", st2: "(/smáil fôr dâ fôu-tôu/)" },
+                { pt: "FO-LHA", en: "Leaf", tr: "(LÍF)", emoji: "🍂", s1: "Green leaf.", t1: "Folha verde.", st1: "(/grín líf/)", s2: "A leaf on the floor.", t2: "Uma folha no chão.", st2: "(/ê líf on dâ flôr/)" },
+                { pt: "FON-TE", en: "Fountain", tr: "(FÁUN-TÊN)", emoji: "⛲", s1: "Water fountain.", t1: "Fonte de água.", st1: "(/uó-têr fáun-tên/)", s2: "Garden fountain.", t2: "Fonte de jardim.", st2: "(/gár-dên fáun-tên/)" },
+                { pt: "FOR-MI-GA", en: "Ant", tr: "(ÉNT)", emoji: "🐜", s1: "The ant is tiny.", t1: "A formiga é minúscula.", st1: "(/dâ ént iz tái-ni/)", s2: "Red ant.", t2: "Formiga vermelha.", st2: "(/réd ént/)" },
+                { pt: "FO-GUE-TE", en: "Rocket", tr: "(RÓ-KÊT)", emoji: "🚀", s1: "Space rocket.", t1: "Foguete espacial.", st1: "(/spêiss ró-kêt/)", s2: "A fast rocket.", t2: "Um foguete rápido.", st2: "(/ê fés-t ró-kêt/)" },
+                { pt: "FOR-NO", en: "Oven", tr: "(Â-VÊN)", emoji: "🥘", s1: "The oven is hot.", t1: "O forno está quente.", st1: "(/dâ â-vên iz hót/)", s2: "Pizza in the oven.", t2: "Pizza no forno.", st2: "(/pít-sa in dâ â-vên/)" },
+                { pt: "FO-ME", en: "Hunger", tr: "(HÂN-GUÊR)", emoji: "😋", s1: "I have hunger.", t1: "Eu tenho fome.", st1: "(/ai hév hân-guêr/)", s2: "No more hunger.", t2: "Sem mais fome.", st2: "(/nôu môr hân-guêr/)" },
+                { pt: "FO-FO", en: "Cute", tr: "(KIÚT)", emoji: "🧸", s1: "The baby is cute.", t1: "O bebê é fofo.", st1: "(/dâ bêi-bi iz kiút/)", s2: "Cute teddy bear.", t2: "Ursinho de pelúcia fofo.", st2: "(/kiút té-di bêr/)" },
+                { pt: "FO-NE", en: "Headphones", tr: "(HÉD-FÔUNZ)", emoji: "🎧", s1: "Use headphones.", t1: "Use fones.", st1: "(/iuz héd-fôunz/)", s2: "Blue headphones.", t2: "Fones azuis.", st2: "(/blu héd-fôunz/)" },
+                { pt: "FOR-TE", en: "Strong", tr: "(STRÓNG)", emoji: "💪", s1: "He is strong.", t1: "Ele é forte.", st1: "(/hi iz stróng/)", s2: "Strong man.", t2: "Homem forte.", st2: "(/stróng mén/)" }
+            ],
+            fu: [
+                { pt: "FU-MA-ÇA", en: "Smoke", tr: "(SMÔUK)", emoji: "💨", s1: "Fire smoke.", t1: "Fumaça de fogo.", st1: "(/fái-êr smôuk/)", s2: "White smoke.", t2: "Fumaça branca.", st2: "(/uáit smôuk/)" },
+                { pt: "FU-TE-BOL", en: "Soccer", tr: "(SÓ-KÊR)", emoji: "⚽", s1: "I play soccer.", t1: "Eu jogo futebol.", st1: "(/ai plêi só-kêr/)", s2: "Soccer is fun.", t2: "Futebol é divertido.", st2: "(/só-kêr iz fân/)" },
+                { pt: "FUN-DO", en: "Bottom", tr: "(BÓ-TÔM)", emoji: "⬇️", s1: "The bottom of the sea.", t1: "O fundo do mar.", st1: "(/dâ bó-tôm ôv dâ sí/)", s2: "Deep bottom.", t2: "Fundo profundo.", st2: "(/díp bó-tôm/)" },
+                { pt: "FU-NIL", en: "Funnel", tr: "(FÂ-NÊL)", emoji: "🌪️", s1: "Use a funnel.", t1: "Use um funil.", st1: "(/iuz ê fâ-nêl/)", s2: "Blue funnel.", t2: "Funil azul.", st2: "(/blu fâ-nêl/)" },
+                { pt: "FU-RA-CÃO", en: "Hurricane", tr: "(HÊ-RI-KÊIN)", emoji: "🌀", s1: "Big hurricane.", t1: "Furacão grande.", st1: "(/bíg hê-ri-kêin/)", s2: "Strong hurricane.", t2: "Furacão forte.", st2: "(/stróng hê-ri-kêin/)" },
+                { pt: "FU-BÁ", en: "Cornmeal", tr: "(KÓRN-MÍL)", emoji: "🌽", s1: "Cornmeal cake.", t1: "Bolo de fubá.", st1: "(/kórn-míl kêik/)", s2: "I like cornmeal.", t2: "Eu gosto de fubá.", st2: "(/ai láik kórn-míl/)" },
+                { pt: "FU-GIR", en: "Escape", tr: "(ÉSS-KÊIP)", emoji: "🏃", s1: "Escape from the cage.", t1: "Fuja da gaiola.", st1: "(/éss-kêip frôm dâ kêidj/)", s2: "Try to escape.", t2: "Tente fugir.", st2: "(/trái tu éss-kêip/)" },
+                { pt: "FU-RO", en: "Hole", tr: "(HÔUL)", emoji: "🕳️", s1: "Small hole.", t1: "Furo pequeno.", st1: "(/smól hôul/)", s2: "Hole in the wall.", t2: "Furo na parede.", st2: "(/hôul in dâ uól/)" },
+                { pt: "FU-I-NHA", en: "Ferret", tr: "(FÉ-RÊT)", emoji: "🦦", s1: "Cute ferret.", t1: "Fuinha fofa.", st1: "(/kiút fé-rêt/)", s2: "Brown ferret.", t2: "Fuinha marrom.", st2: "(/bráun fé-rêt/)" },
+                { pt: "FU-TU-RO", en: "Future", tr: "(FIÚ-TCHÊR)", emoji: "🔮", s1: "See the future.", t1: "Veja o futuro.", st1: "(/sí dâ fiú-tchêr/)", s2: "Bright future.", t2: "Futuro brilhante.", st2: "(/bráit fiú-tchêr/)" },
+                { pt: "FUS-CA", en: "Beetle car", tr: "(BÍ-TOL KÁR)", emoji: "🚗", s1: "Blue beetle car.", t1: "Carro fusca azul.", st1: "(/blu bí-tol kár/)", s2: "Classic car.", t2: "Carro clássico.", st2: "(/klés-sik kár/)" },
+                { pt: "FÚ-RI-A", en: "Fury", tr: "(FIÚ-RI)", emoji: "😡", s1: "Great fury.", t1: "Grande fúria.", st1: "(/grêit fiú-ri/)", s2: "Control the fury.", t2: "Controle a fúria.", st2: "(/kôn-trôul dâ fiú-ri/)" }
+            ],
+            fao: [
+                { pt: "GAR-RA-FÃO", en: "Jug", tr: "(DJÂG)", emoji: "🍶", s1: "Water jug.", t1: "Garrafão de água.", st1: "(/uó-têr djâg/)", s2: "Fill the jug.", t2: "Encha o garrafão.", st2: "(/fíl dâ djâg/)" },
+                { pt: "CHE-FÃO", en: "Big Boss", tr: "(BÍG BÓS)", emoji: "👨‍🍳", s1: "He is the big boss.", t1: "Ele é o chefão.", st1: "(/hi iz dâ bíg bós/)", s2: "The chefão is here.", t2: "O chefão está aqui.", st2: "(/dâ shê-fâun iz hír/)" },
+                { pt: "TI-FÃO", en: "Typhoon", tr: "(TÁI-FÚN)", emoji: "🌬️", s1: "Strong typhoon.", t1: "Tifão forte.", st1: "(/stróng tái-fún/)", s2: "Typhoon wind.", t2: "Vento de tifão.", st2: "(/tái-fún uínd/)" },
+                { pt: "SI-FÃO", en: "Siphon", tr: "(SÁI-FÔN)", emoji: "🚽", s1: "Clean the siphon.", t1: "Limpe o sifão.", st1: "(/klín dâ sái-fôn/)", s2: "The siphon is broken.", t2: "O sifão está quebrado.", st2: "(/dâ sái-fôn iz brôu-kên/)" },
+                { pt: "BU-FÃO", en: "Buffoon", tr: "(BÂ-FÚN)", emoji: "🃏", s1: "Don't be a buffoon.", t1: "Não seja um bufão.", st1: "(/dount bi ê bâ-fún/)", s2: "Funny buffoon.", t2: "Bufão engraçado.", st2: "(/fâ-ni bâ-fún/)" },
+                { pt: "BI-FÃO", en: "Big Steak", tr: "(BÍG STÊIK)", emoji: "🥩", s1: "A big steak.", t1: "Um bifão.", st1: "(/ê bíg stêik/)", s2: "I want a big steak.", t2: "Eu quero um bifão.", st2: "(/ai uónt ê bíg stêik/)" },
+                { pt: "FO-FÃO", en: "Big Cute", tr: "(BÍG KIÚT)", emoji: "🧸", s1: "Fofão character.", t1: "Personagem Fofão.", st1: "(/fô-fâun ké-râk-têr/)", s2: "What a big cute doll.", t2: "Que boneco fofão grande.", st2: "(/uót ê bíg kiút dól/)" }
+            ]
+        };
+
+        function renderBlocks() {
+            for (const section in data) {
+                const container = document.getElementById(`grid-${section}`);
+                data[section].forEach(item => {
+                    const syllables = item.pt.split("-");
+                    let sylButtons = syllables.map(s => `<button onclick="speakPT('${s}')" class="syllable-btn">${s}</button>`).join("");
+                    
+                    const card = `
+                        <div class="card-word p-4 flex flex-col items-center gap-4">
+                            <div class="w-24 h-24 bg-gray-100 rounded-full flex items-center justify-center text-4xl shadow-inner">${item.emoji}</div>
+                            <div class="w-full text-center flex-1 flex flex-col justify-between">
+                                <div>
+                                    <div class="flex gap-1 mb-3 justify-center flex-wrap">${sylButtons}</div>
+                                    <div class="flex items-center gap-2 mb-3 justify-center">
+                                        <span class="text-xl font-bold text-blue-600 uppercase">${item.en}</span>
+                                        <span class="transcription">${item.tr}</span>
+                                        <button onclick="speakEN('${item.en}')" class="btn-audio">🔊</button>
+                                    </div>
+                                </div>
+                                <div class="bg-gray-50 p-3 rounded-xl border-l-4 border-blue-300 text-left space-y-2 mt-auto">
+                                    <div class="mb-2">
+                                        <span class="text-[11px] font-bold block">1. ${item.s1}</span>
+                                        <span class="translation-text">${item.t1}</span>
+                                        <div class="flex items-center gap-2 mt-1">
+                                            <span class="transcription text-[9px]">${item.st1}</span>
+                                            <button onclick="speakEN('${item.s1}')" class="btn-audio text-[9px] py-0 px-2">🔊</button>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <span class="text-[11px] font-bold block">2. ${item.s2}</span>
+                                        <span class="translation-text">${item.t2}</span>
+                                        <div class="flex items-center gap-2 mt-1">
+                                            <span class="transcription text-[9px]">${item.st2}</span>
+                                            <button onclick="speakEN('${item.s2}')" class="btn-audio text-[9px] py-0 px-2">🔊</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>`;
+                    container.innerHTML += card;
+                });
+            }
+        }
+
+        // Função corrigida para garantir voz brasileira nas sílabas
+        function speakPT(text) {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                // Espaço extra e minúsculas para forçar som de sílaba
+                const utterance = new SpeechSynthesisUtterance(text.toLowerCase() + " ");
+                utterance.lang = 'pt-BR';
+                
+                const voices = window.speechSynthesis.getVoices();
+                // Filtra estritamente por vozes brasileiras
+                const brVoice = voices.find(v => (v.lang === 'pt-BR' || v.lang === 'pt_BR') && 
+                                           (v.name.includes('Google') || v.name.includes('Maria') || v.name.includes('Daniel') || v.name.includes('Francisca') || v.name.includes('Luciana')));
+                
+                if (brVoice) utterance.voice = brVoice;
+                
+                utterance.rate = 0.7; 
+                utterance.pitch = 1.1; 
+                window.speechSynthesis.speak(utterance);
+            }
+        }
+
+        function speakEN(text) {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(text);
+                const voices = window.speechSynthesis.getVoices();
+                // Filtra estritamente por vozes americanas
+                let selectedVoice = voices.find(v => v.lang === 'en-US' && (v.name.includes('Google') || v.name.includes('Natural'))) ||
+                                    voices.find(v => v.lang === 'en-US' && v.name.includes('Siri')) ||
+                                    voices.find(v => v.lang.startsWith('en-US'));
+
+                if (selectedVoice) {
+                    utterance.voice = selectedVoice;
+                    utterance.lang = selectedVoice.lang;
+                } else {
+                    utterance.lang = 'en-US';
+                }
+                utterance.rate = 0.85;
+                window.speechSynthesis.speak(utterance);
+            }
+        }
+
+        window.onload = renderBlocks;
+        window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
+    </script>
+</body>
+</html>
